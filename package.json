@@ -8,7 +8,8 @@
     "start": "bun src/dev.ts",
     "typecheck": "bun check",
     "worker:dev": "wrangler dev",
-    "worker:deploy": "wrangler deploy"
+    "worker:deploy": "wrangler deploy",
+    "webhook:set": "bun scripts/set-webhook.ts"
   },
   "devDependencies": {
     "@types/bun": "latest",
