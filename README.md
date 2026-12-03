@@ -1,6 +1,6 @@
 # cssnt-bot
 
-Telegram business bot ([@cssnt_bot](https://t.me/cssnt_bot)) that replies to TikTok links with the video.
+Share TikToks with a non-ADHD friend via the Telegram business bot ([@cssnt_bot](https://t.me/cssnt_bot)).
 
 ## Setup
 
