@@ -1,0 +1,23 @@
+{
+  "name": "cssnt-bot",
+  "module": "src/dev.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch src/dev.ts",
+    "start": "bun src/dev.ts",
+    "typecheck": "bun check",
+    "worker:dev": "wrangler dev",
+    "worker:deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "wrangler": "^4.170.0"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "grammy": "^1.48.0"
+  }
+}
